@@ -17,7 +17,10 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="1500DollarSite.com: custom small business websites for $1,500">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-11-13T00:00:00-06:00">
+  <meta property="article:modified_time" content="2026-12-03T00:00:00-06:00">
+  <meta property="article:author" content="Cory Keane">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Compare Small Business Website Options | 1500DollarSite.com">
   <meta name="twitter:description" content="Honest comparisons of small business website options: Wix and Squarespace, monthly website plans, freelancers, and agencies vs. a $1,500 website you own.">
@@ -38,9 +41,9 @@
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Open+Sans:wght@400;500;600;700&family=Questrial:wght@400&display=swap" rel="stylesheet">
 
-  <!-- Vendor CSS Files -->
-  <link href="/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <!-- Vendor CSS: slim copies with only the rules this site uses (_scripts/purge_css.py) -->
+  <link href="/assets/vendor/bootstrap/css/bootstrap.purged.min.css" rel="stylesheet">
+  <link href="/assets/vendor/bootstrap-icons/bootstrap-icons.purged.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="/assets/css/main.css" rel="stylesheet">
@@ -50,7 +53,7 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "ProfessionalService",
+      "@type": "Organization",
       "@id": "https://1500dollarsite.com/#business",
       "name": "1500DollarSite.com",
       "url": "https://1500dollarsite.com/",
@@ -58,8 +61,7 @@
       "image": "https://1500dollarsite.com/assets/img/og-image.png",
       "description": "A custom, professionally built 10–15 page website for your small business for a flat $1,500. Copywriting, design, and local SEO included. You own the code, hosting is free, and there are no required monthly fees. A service of IODEV.",
       "slogan": "Custom small business websites for $1,500. You own it. No monthly fees.",
-      "priceRange": "$1,500+",
-      "currenciesAccepted": "USD",
+      "contactPoint": { "@type": "ContactPoint", "contactType": "customer service", "url": "https://1500dollarsite.com/contact/", "areaServed": "US", "availableLanguage": "English" },
       "founder": { "@id": "https://1500dollarsite.com/#founder" },
       "parentOrganization": { "@id": "https://www.iodev.com/#organization" },
       "areaServed": [
@@ -88,7 +90,10 @@
       "@id": "https://www.iodev.com/#organization",
       "name": "IODEV",
       "url": "https://www.iodev.com/",
+      "description": "IODEV is a Chicago software development company that builds websites and custom software for businesses. It runs 1500DollarSite.com.",
+      "foundingDate": "2016",
       "founder": { "@id": "https://1500dollarsite.com/#founder" },
+      "subOrganization": { "@id": "https://1500dollarsite.com/#business" },
       "address": { "@type": "PostalAddress", "addressLocality": "Chicago", "addressRegion": "IL", "addressCountry": "US" }
     },
     {
@@ -130,6 +135,23 @@
         { "@type": "ListItem", "position": 2, "name": "Resources", "item": "https://1500dollarsite.com/resources/" },
         { "@type": "ListItem", "position": 3, "name": "Compare", "item": "https://1500dollarsite.com/resources/compare/" }
       ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://1500dollarsite.com/resources/compare/#article",
+      "headline": "Compare Your Website Options",
+      "description": "Honest comparisons of small business website options: Wix and Squarespace, monthly website plans, freelancers, and agencies vs. a $1,500 website you own.",
+      "url": "https://1500dollarsite.com/resources/compare/",
+      "datePublished": "2026-11-13",
+      "dateModified": "2026-12-03",
+      "mainEntityOfPage": { "@id": "https://1500dollarsite.com/resources/compare/#webpage" },
+      "image": "https://1500dollarsite.com/assets/img/og-image.png",
+      "inLanguage": "en-US",
+      "articleSection": "Resources",
+      "wordCount": 118,
+      "author": { "@id": "https://1500dollarsite.com/#founder" },
+      "publisher": { "@id": "https://1500dollarsite.com/#business" },
+      "isPartOf": { "@id": "https://1500dollarsite.com/#website" }
     },
     {
       "@type": "ItemList",
