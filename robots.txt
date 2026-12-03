@@ -1,3 +1,6 @@
+# 1500DollarSite.com: every page is open to search engines and AI assistants.
+# Old URLs (e.g. /resources/faq/) stay crawlable so search engines can follow their redirects.
+# Staging builds leave this file out (see _plugins/staging.rb).
 User-agent: *
 Allow: /
 

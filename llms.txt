@@ -1,26 +1,28 @@
 # 1500DollarSite.com
 
-> A custom, professionally built 5–10 page website for your small business for a flat $1,500. Copywriting, design, and local SEO included. You own the code, hosting is free, and there are no required monthly fees. A service of IODEV.
+> A custom, professionally built 10–15 page website for your small business for a flat $1,500. Copywriting, design, and local SEO included. You own the code, hosting is free, and there are no required monthly fees. A service of IODEV.
 
 1500DollarSite.com is a service of IODEV (https://www.iodev.com), founded by Cory Keane. It builds custom static websites for U.S. small businesses.
 
 ## Key facts
 
-- Price: $1,500 flat for a custom 5–10 page website ($750 upfront, $750 at launch)
+- Price: $1,500 flat for a custom 10–15 page website ($750 upfront, $750 at launch)
 - Larger or custom projects: custom pricing, quoted by IODEV (https://www.iodev.com)
 - Included: custom design, copywriting, photos (yours or royalty-free stock photos), basic text logo, contact forms, mobile-first build, local SEO setup, Google Business Profile help, one full round of revisions, 30 days of launch support
 - Ownership: the client owns the code, content, domain, and hosting account
 - Ongoing costs: no required monthly fees; hosting is free (usually Cloudflare Pages); the client pays only for their domain (~$10–$20/year)
 - Optional services: one-off updates $75/hour, Website Care $49/month, Local SEO Growth from $199/month
 - Typical timeline: about one month
-- Service areas: in person in Chicagoland and Dallas–Fort Worth; remote nationwide
+- Service areas: in person in Chicagoland and Dallas–Fort Worth; remote in all 50 states
 - Contact: https://1500dollarsite.com/contact/
 
 ## Main pages
 
-- [Small Business Website Pricing: $1,500 Flat](https://1500dollarsite.com/pricing/): Small business website pricing: $1,500 flat for a custom 5–10 page site, $750 to start and $750 at launch. No required monthly fees. Bigger projects quoted.
-- [What's Included in a $1,500 Website](https://1500dollarsite.com/about/whats-included/): Everything in a $1,500 small business website: custom design, 5–10 pages, copywriting, photos, a basic logo, local SEO, free hosting, and full ownership.
+- [Small Business Website Pricing: $1,500 Flat](https://1500dollarsite.com/pricing/): Small business website pricing: $1,500 flat for a custom 10–15 page site, $750 to start and $750 at launch. No required monthly fees. Bigger projects quoted.
+- [What's Included in a $1,500 Website](https://1500dollarsite.com/about/whats-included/): Everything in a $1,500 small business website: custom design, 10–15 pages, copywriting, photos, a basic logo, local SEO, free hosting, and full ownership.
 - [How It Works: Our Website Design Process](https://1500dollarsite.com/about/how-it-works/): How a $1,500 small business website project works: free consultation, $750 deposit, copy and design, one full revision round, and launch in about one month.
+- [Websites for Every Kind of Small Business](https://1500dollarsite.com/industries/): Custom $1,500 websites for contractors, roofers, plumbers, salons, dentists, restaurants, law firms, accountants, photographers, nonprofits, and more. See the plan for yours.
+- [Small Business Websites in All 50 States](https://1500dollarsite.com/locations/): Custom $1,500 small business websites in all 50 states, with in-person meetings in Chicagoland and Dallas–Fort Worth. Find your state and see how we help.
 - [Free Small Business Website Resources](https://1500dollarsite.com/resources/): Free small business website resources: a planning checklist, honest comparisons of builders, monthly plans, freelancers, and agencies, plus common questions.
 - [Small Business Website Planning Checklist](https://1500dollarsite.com/resources/website-planning-checklist/): A free, practical checklist for planning a small business website, covering goals, pages, content, photos, domain, SEO, and questions to ask any web designer.
 - [Compare Small Business Website Options](https://1500dollarsite.com/resources/compare/): Honest comparisons of small business website options: Wix and Squarespace, monthly website plans, freelancers, and agencies vs. a $1,500 website you own.
@@ -30,15 +32,105 @@
 - [Free Small Business Website Consultation](https://1500dollarsite.com/free-consultation/): Request a free consultation for a $1,500 custom small business website. Tell us about your business and we'll reply within one business day.
 - [Contact Us About a Small Business Website](https://1500dollarsite.com/contact/): Contact 1500DollarSite.com with questions about our $1,500 custom small business websites. We reply within one business day.
 
+## Industries
+
+- [Websites for Contractors & Remodelers](https://1500dollarsite.com/industries/contractors/): Custom websites for general contractors, remodelers, and builders for a flat $1,500. Project galleries, service-area SEO, and estimate request forms. No monthly fees.
+- [Websites for Landscaping & Lawn Care Companies](https://1500dollarsite.com/industries/landscaping/): Custom websites for landscaping, lawn care, and snow removal companies for $1,500 flat. Seasonal services, service-area SEO, and quote request forms. No monthly fees.
+- [Websites for Cleaning Companies](https://1500dollarsite.com/industries/cleaning-services/): Custom websites for house cleaning, maid service, and commercial cleaning companies for $1,500 flat. Online booking, trust signals, and local SEO. You own it.
+- [Websites for Plumbers, HVAC & Electricians](https://1500dollarsite.com/industries/plumbing-hvac-electrical/): Custom websites for plumbing, HVAC, and electrical contractors for $1,500 flat. Emergency call buttons, service pages, and local SEO. You own the site.
+- [Websites for Auto Repair Shops](https://1500dollarsite.com/industries/auto-repair/): Custom websites for independent auto repair shops, mechanics, and detailers for a flat $1,500. Service pages, appointment requests, and local SEO with no monthly fees.
+- [Websites for Consultants & Coaches](https://1500dollarsite.com/industries/consultants-coaches/): Custom websites for consultants, business coaches, and life coaches for $1,500 flat. Positioning-focused copywriting, booking integration, and no monthly fees.
+- [Websites for Accountants & Bookkeepers](https://1500dollarsite.com/industries/accountants-bookkeepers/): Custom websites for CPAs, accountants, tax preparers, and bookkeepers for a flat $1,500. Service pages, client portal links, and local SEO. No monthly fees.
+- [Websites for Real Estate Agents](https://1500dollarsite.com/industries/real-estate-agents/): Custom websites for real estate agents and small teams for $1,500 flat. Neighborhood guides, IDX links, lead capture, and full ownership even if you change brokerages.
+- [Websites for Small Law Firms & Solo Attorneys](https://1500dollarsite.com/industries/law-firms/): Custom websites for solo attorneys and small law firms for $1,500 flat. Practice area pages, attorney bios, consultation forms, and local SEO. No monthly fees.
+- [Websites for Salons, Spas & Barbershops](https://1500dollarsite.com/industries/salons-barbershops/): Custom websites for hair salons, barbershops, nail salons, and day spas for $1,500 flat. Online booking integration, service menus, and galleries. You own it.
+- [Websites for Personal Trainers & Fitness Studios](https://1500dollarsite.com/industries/fitness-trainers/): Custom websites for personal trainers, gyms, yoga studios, and fitness studios for $1,500 flat. Class schedules, trial offers, and booking integration. No monthly fees.
+- [Websites for Therapists, Chiropractors & Wellness Practitioners](https://1500dollarsite.com/industries/wellness-practitioners/): Custom websites for therapists, counselors, chiropractors, massage therapists, acupuncturists, and other wellness practitioners for $1,500 flat. You own it.
+- [Websites for Restaurants, Cafes & Bakeries](https://1500dollarsite.com/industries/restaurants-cafes/): Custom websites for restaurants, cafes, coffee shops, and bakeries for $1,500 flat. Mobile-friendly menus, online ordering links, reservations, and local SEO. You own it.
+- [Websites for Food Trucks & Caterers](https://1500dollarsite.com/industries/food-trucks-caterers/): Custom websites for food trucks, caterers, and personal chefs for $1,500 flat. Schedules, event booking forms, menus, and local SEO. No monthly fees, and you own it.
+- [Websites for Roofing Companies](https://1500dollarsite.com/industries/roofers/): Custom websites for roofing companies for $1,500 flat. Inspection request forms, storm damage and insurance claim pages, project photos, and local SEO. No monthly fees.
+- [Websites for Dentists & Dental Practices](https://1500dollarsite.com/industries/dentists/): Custom websites for dentists and independent dental practices for $1,500 flat. New patient pages, service pages, insurance info, booking links, and local SEO. You own it.
+- [Websites for Photographers](https://1500dollarsite.com/industries/photographers/): Custom websites for wedding, portrait, family, and commercial photographers for $1,500 flat. Fast portfolio galleries, packages, inquiry forms, and local SEO. No monthly fees.
+- [Websites for Groomers, Pet Sitters & Dog Trainers](https://1500dollarsite.com/industries/pet-services/): Custom websites for pet groomers, dog walkers, pet sitters, and dog trainers for $1,500 flat. Service menus, booking links, policies, and local SEO. No monthly fees.
+- [Websites for Florists & Flower Shops](https://1500dollarsite.com/industries/florists/): Custom websites for independent florists and flower shops for $1,500 flat. Arrangement galleries, wedding and event inquiries, delivery areas, and local SEO. You own it.
+- [Websites for Nonprofits & Community Organizations](https://1500dollarsite.com/industries/nonprofits/): Custom websites for small nonprofits, churches, and community organizations for $1,500 flat. Mission and program pages, donation links, volunteer forms, and events.
+
+## Locations
+
+- [Small Business Website Design in Chicago & Chicagoland](https://1500dollarsite.com/locations/chicago/): Affordable custom website design for Chicago and Chicagoland small businesses. A 10–15 page site for $1,500 flat, with local SEO, in-person meetings, and no monthly fees.
+- [Small Business Website Design in Dallas–Fort Worth](https://1500dollarsite.com/locations/dallas-fort-worth/): Affordable custom website design for Dallas, Fort Worth, and DFW Metroplex small businesses. A 10–15 page site for $1,500 flat with local SEO and no monthly fees.
+- [Affordable Small Business Websites, Nationwide](https://1500dollarsite.com/locations/nationwide/): Custom small business websites anywhere in the United States for $1,500 flat. Remote process by video and email, with local SEO for your city and no monthly fees.
+
+## States
+
+Every state page covers how customers there find local businesses and what we'd put on a website. Price and process are the same in every state.
+
+- [Alabama](https://1500dollarsite.com/locations/alabama/)
+- [Alaska](https://1500dollarsite.com/locations/alaska/)
+- [Arizona](https://1500dollarsite.com/locations/arizona/)
+- [Arkansas](https://1500dollarsite.com/locations/arkansas/)
+- [California](https://1500dollarsite.com/locations/california/)
+- [Colorado](https://1500dollarsite.com/locations/colorado/)
+- [Connecticut](https://1500dollarsite.com/locations/connecticut/)
+- [Delaware](https://1500dollarsite.com/locations/delaware/)
+- [Florida](https://1500dollarsite.com/locations/florida/)
+- [Georgia](https://1500dollarsite.com/locations/georgia/)
+- [Hawaii](https://1500dollarsite.com/locations/hawaii/)
+- [Idaho](https://1500dollarsite.com/locations/idaho/)
+- [Illinois](https://1500dollarsite.com/locations/illinois/)
+- [Indiana](https://1500dollarsite.com/locations/indiana/)
+- [Iowa](https://1500dollarsite.com/locations/iowa/)
+- [Kansas](https://1500dollarsite.com/locations/kansas/)
+- [Kentucky](https://1500dollarsite.com/locations/kentucky/)
+- [Louisiana](https://1500dollarsite.com/locations/louisiana/)
+- [Maine](https://1500dollarsite.com/locations/maine/)
+- [Maryland](https://1500dollarsite.com/locations/maryland/)
+- [Massachusetts](https://1500dollarsite.com/locations/massachusetts/)
+- [Michigan](https://1500dollarsite.com/locations/michigan/)
+- [Minnesota](https://1500dollarsite.com/locations/minnesota/)
+- [Mississippi](https://1500dollarsite.com/locations/mississippi/)
+- [Missouri](https://1500dollarsite.com/locations/missouri/)
+- [Montana](https://1500dollarsite.com/locations/montana/)
+- [Nebraska](https://1500dollarsite.com/locations/nebraska/)
+- [Nevada](https://1500dollarsite.com/locations/nevada/)
+- [New Hampshire](https://1500dollarsite.com/locations/new-hampshire/)
+- [New Jersey](https://1500dollarsite.com/locations/new-jersey/)
+- [New Mexico](https://1500dollarsite.com/locations/new-mexico/)
+- [New York](https://1500dollarsite.com/locations/new-york/)
+- [North Carolina](https://1500dollarsite.com/locations/north-carolina/)
+- [North Dakota](https://1500dollarsite.com/locations/north-dakota/)
+- [Ohio](https://1500dollarsite.com/locations/ohio/)
+- [Oklahoma](https://1500dollarsite.com/locations/oklahoma/)
+- [Oregon](https://1500dollarsite.com/locations/oregon/)
+- [Pennsylvania](https://1500dollarsite.com/locations/pennsylvania/)
+- [Rhode Island](https://1500dollarsite.com/locations/rhode-island/)
+- [South Carolina](https://1500dollarsite.com/locations/south-carolina/)
+- [South Dakota](https://1500dollarsite.com/locations/south-dakota/)
+- [Tennessee](https://1500dollarsite.com/locations/tennessee/)
+- [Texas](https://1500dollarsite.com/locations/texas/)
+- [Utah](https://1500dollarsite.com/locations/utah/)
+- [Vermont](https://1500dollarsite.com/locations/vermont/)
+- [Virginia](https://1500dollarsite.com/locations/virginia/)
+- [Washington](https://1500dollarsite.com/locations/washington/)
+- [West Virginia](https://1500dollarsite.com/locations/west-virginia/)
+- [Wisconsin](https://1500dollarsite.com/locations/wisconsin/)
+- [Wyoming](https://1500dollarsite.com/locations/wyoming/)
+
 ## Comparisons
 
-- [$1,500 Website vs. Wix & Squarespace](https://1500dollarsite.com/resources/compare/website-builders/)
-- [$1,500 Website vs. Monthly Website Subscriptions](https://1500dollarsite.com/resources/compare/website-subscriptions/)
-- [$1,500 Website vs. Hiring a Freelancer](https://1500dollarsite.com/resources/compare/freelancers/)
-- [$1,500 Website vs. Other Web Design Agencies](https://1500dollarsite.com/resources/compare/other-agencies/)
+- [$1,500 Website vs. Wix & Squarespace](https://1500dollarsite.com/resources/compare/website-builders/): Compare a $1,500 custom website you own with Wix, Squarespace, and other DIY website builders. Cost over time, ownership, time investment, and SEO.
+- [$1,500 Website vs. Monthly Website Subscriptions](https://1500dollarsite.com/resources/compare/website-subscriptions/): Compare a $1,500 website you own with monthly website plans ($50–$300/month): total cost, ownership, contracts, and what happens when you cancel.
+- [$1,500 Website vs. Hiring a Freelancer](https://1500dollarsite.com/resources/compare/freelancers/): Compare a $1,500 custom website with hiring a freelancer on Fiverr, Upwork, or locally: price, reliability, copywriting, SEO, ownership, and accountability.
+- [$1,500 Website vs. Other Web Design Agencies](https://1500dollarsite.com/resources/compare/other-agencies/): Compare a $1,500 small business website with web design agencies charging $3,000–$15,000+: price, process, timeline, ownership, and what you get.
 
 
 ## Blog
 
 - [Your Website Should Belong to You](https://1500dollarsite.com/blog/own-your-website/): Why owning your small business website matters: own the code, content, domain, and hosting account, with free hosting and no required monthly fees.
 
+
+## Optional
+
+- [XML sitemap](https://1500dollarsite.com/sitemap.xml): every indexable URL, split by section
+- [Blog RSS feed](https://1500dollarsite.com/feed.xml)
+- [Parent company: IODEV](https://www.iodev.com/)
